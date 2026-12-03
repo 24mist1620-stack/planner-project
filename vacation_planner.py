@@ -96,7 +96,7 @@ st.markdown("""
 div.stButton > button {
     border-radius: 10px; font-weight: 650; min-height: 42px;
 }
-[data-testid="stMetricValue"] { color: red; }
+[data-testid="stMetricValue"] { color: #53d9aa; }
 </style>
 <div class="hero">
   <h1>새해 계획표</h1>
